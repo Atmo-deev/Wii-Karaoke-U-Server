@@ -1,0 +1,9 @@
+[WKU_AXVoiceProtectFix]
+moduleMatches = 0x4A7E8B54
+
+# Cemu returns "protected" for a free voice (threadMPTR == NULL), real AX returns 0.
+# Each site was: bl AXVoiceIsProtected
+0x0204411C = li r3, 0
+0x021AF284 = li r3, 0
+# task state 3 waits here until 0 -> white screen after setup
+0x021AFC34 = li r3, 0

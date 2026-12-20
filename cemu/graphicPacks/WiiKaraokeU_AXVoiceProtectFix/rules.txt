@@ -1,0 +1,6 @@
+[Definition]
+titleIds = 0005000010149600
+name = AXVoiceIsProtected fix (white screen)
+path = "Wii Karaoke U by JOYSOUND/Workarounds/AXVoiceIsProtected fix"
+description = Cemu reports a free AX voice as protected, so the game waits forever on a white screen after setup. Forces AXVoiceIsProtected to 0 at 0x021AFC34.
+version = 7

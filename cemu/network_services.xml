@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NetworkServices>
+  <ServiceName>Wii Karaoke U Local</ServiceName>
+  <Account>
+    <URL>https://127.0.0.1</URL>
+  </Account>
+  <OLV>
+    <URL>https://127.0.0.1</URL>
+  </OLV>
+  <BOSS>
+    <URL>https://127.0.0.1</URL>
+  </BOSS>
+  <ECS>
+    <URL>https://127.0.0.1/ecs/services/ECommerceSOAP</URL>
+  </ECS>
+  <IAS>
+    <URL>https://127.0.0.1/ias/services/IdentityAuthenticationSOAP</URL>
+  </IAS>
+  <CAS>
+    <URL>https://127.0.0.1/cas/services/CatalogingSOAP</URL>
+  </CAS>
+  <NUS>
+    <URL>https://127.0.0.1/nus/services/NetUpdateSOAP</URL>
+  </NUS>
+</NetworkServices>

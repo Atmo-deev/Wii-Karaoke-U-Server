@@ -1,0 +1,4 @@
+# À ajouter dans C:\Windows\System32\drivers\etc\hosts (en Administrateur) pour les tests Cemu en local :
+127.0.0.1 ssl.wahp.wah.wup.app.nintendo.net
+127.0.0.1 account.pretendo.cc
+127.0.0.1 account.nintendo.net
