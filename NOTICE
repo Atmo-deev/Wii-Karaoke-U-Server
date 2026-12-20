@@ -1,0 +1,22 @@
+Wii Karaoke U NEX Server
+Copyright (c) 2026 Atmo
+
+This server is built on the Pretendo Network NEX stack:
+
+  - github.com/PretendoNetwork/nex-go
+  - github.com/PretendoNetwork/nex-protocols-go
+  - github.com/PretendoNetwork/nex-protocols-common-go
+  - github.com/PretendoNetwork/plogger-go
+
+all licensed under the GNU Affero General Public License v3.0 (AGPL-3.0).
+
+third_party/nex-protocols-common-go-patch/ is a vendored fork of
+nex-protocols-common-go with Ranking fixes. It keeps its own upstream
+AGPL-3.0 LICENSE.
+
+Game constants (NEX access key dfc5a4ac, game server ID 10100d01, NEX 3.4.0)
+and the JOY-U2 / WAHP / UJK0 formats were reverse engineered from the EUR
+Wii Karaoke U by JOYSOUND executable (title ID 0005000010149600).
+
+No proprietary Nintendo, JOYSOUND, or XING code, XOR keys, audio files, or
+lyrics are included in this repository.

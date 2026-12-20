@@ -1,0 +1,2 @@
+# Optional Python dependency for tools/romanize_lrc.py
+pykakasi>=2.3.0
